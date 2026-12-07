@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link rel="stylesheet" href="CSS/style.css">
+        <title>KixHub - Sign In</title>
+        <meta charset="utf-8">
+        <style>
+            .auth-container {
+                max-width: 450px;
+                margin: 40px auto;
+                background: #ffffff;
+                padding: 30px;
+                border-radius: 12px;
+                border: 1px solid #eaeaea;
+                box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            }
+            .auth-form {
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+            }
+            .form-group {
+                display: flex;
+                flex-direction: column;
+                gap: 6px;
+                text-align: left;
+            }
+            .form-group label {
+                font-size: 0.9rem;
+                font-weight: 600;
+                color: #111;
+            }
+            .form-group input {
+                padding: 10px 14px;
+                border: 1px solid #ccc;
+                border-radius: 6px;
+                font-size: 0.95rem;
+                outline: none;
+            }
+            .form-group input:focus {
+                border-color: #111;
+            }
+            .auth-btn {
+                background: #111;
+                color: #fff;
+                padding: 12px;
+                border: none;
+                border-radius: 6px;
+                font-size: 1rem;
+                font-weight: 600;
+                cursor: pointer;
+                margin-top: 10px;
+                transition: background 0.2s;
+            }
+            .auth-btn:hover {
+                background: #333;
+            }
+            .auth-switch {
+                text-align: center;
+                margin-top: 15px;
+                font-size: 0.88rem;
+                color: #666;
+            }
+            .auth-switch a {
+                color: #111;
+                font-weight: 600;
+                text-decoration: underline;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="container">
+            <header>
+                <a href="index.html"><img src="Images/Gemini_Generated_Image_9br5vj9br5vj9br5 copy.png" height="260" width="600" alt="KixHub Logo"></a>
+                <h1>Welcome to KixHub!</h1>
+            </header>
+
+            <main>
+                <div class="auth-container">
+                    <h1>Sign In to KixHub</h1>
+                   <form class="auth-form" id="loginForm" action="procesar_login.php" method="POST">
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="example@kixhub.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" name="password" placeholder="••••••••" required>
+                        </div>
+                        <button type="submit" class="auth-btn">Sign In</button>
+                    </form>
+                    <div class="auth-switch">
+                        Don't have an account? <a href="#">Create One</a>
+                    </div>
+                </div>
+            </main>
+
+           <footer class="site-footer">
+    <p>&copy; 2026 KixHub. All rights reserved.</p>
+    <a href="admin_login.php" class="admin-link">Admin</a>
+</footer>
+        </div>
+    </body>
+</html>
